@@ -1,0 +1,7 @@
+,backward,fist,forward,left,right,stop
+backward,10019,3,9,5,4,0
+fist,0,9947,0,0,1,0
+forward,5,1,10054,0,0,0
+left,13,3,1,10053,0,3
+right,3,0,2,3,10028,6
+stop,0,3,0,0,11,9987

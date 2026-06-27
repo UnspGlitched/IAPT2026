@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-06-27T14:24:09",
+  "duration_seconds": 28.399509199894965,
+  "frames_processed": 335,
+  "estimated_fps": 11.795978502376336,
+  "mean_total_frame_ms": 76.14565283623037,
+  "median_total_frame_ms": 70.59829996433109,
+  "mean_mediapipe_ms": 43.476391343552784,
+  "median_mediapipe_ms": 32.70530002191663,
+  "mean_classifier_ms": 59.546620375189335,
+  "median_classifier_ms": 55.15324999578297,
+  "hand_detection_rate": 0.4835820895522388,
+  "prediction_counts": {
+    "none": 173,
+    "fist": 26,
+    "forward": 20,
+    "left": 14,
+    "backward": 12,
+    "stop": 79,
+    "right": 11
+  }
+}

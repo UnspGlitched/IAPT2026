@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-06-26T20:06:09",
+  "dataset": "data/gesture_dataset.csv",
+  "model": "models/gesture_classifier.joblib",
+  "num_samples": 60164,
+  "accuracy": 0.9987367861179443,
+  "labels": [
+    "backward",
+    "fist",
+    "forward",
+    "left",
+    "right",
+    "stop"
+  ],
+  "classification_report": {
+    "backward": {
+      "precision": 0.9979083665338645,
+      "recall": 0.9979083665338645,
+      "f1-score": 0.9979083665338645,
+      "support": 10040.0
+    },
+    "fist": {
+      "precision": 0.9989956814301496,
+      "recall": 0.9998994772818657,
+      "f1-score": 0.9994473750313991,
+      "support": 9948.0
+    },
+    "forward": {
+      "precision": 0.9988078680707332,
+      "recall": 0.999403578528827,
+      "f1-score": 0.9991056345026335,
+      "support": 10060.0
+    },
+    "left": {
+      "precision": 0.9992048504124839,
+      "recall": 0.9980144941923955,
+      "f1-score": 0.9986093175722658,
+      "support": 10073.0
+    },
+    "right": {
+      "precision": 0.9984070091596974,
+      "recall": 0.9986058554072894,
+      "f1-score": 0.9985064223837499,
+      "support": 10042.0
+    },
+    "stop": {
+      "precision": 0.9990996398559424,
+      "recall": 0.9986001399860014,
+      "f1-score": 0.9988498274741211,
+      "support": 10001.0
+    },
+    "accuracy": 0.9987367861179443,
+    "macro avg": {
+      "precision": 0.9987372359104785,
+      "recall": 0.9987386519883739,
+      "f1-score": 0.9987378239163389,
+      "support": 60164.0
+    },
+    "weighted avg": {
+      "precision": 0.9987368747763549,
+      "recall": 0.9987367861179443,
+      "f1-score": 0.9987367103909413,
+      "support": 60164.0
+    }
+  }
+}
